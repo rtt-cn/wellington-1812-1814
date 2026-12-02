@@ -1,0 +1,81 @@
+{
+  "generated": "2026-08-14T05:33:10.924Z",
+  "source": "analysis/03-战斗机制.md",
+  "system": "骰池制(无行列 CRT):每 1 SP 掷 1d6",
+  "dicePool": {
+    "attackHits": [
+      5,
+      6
+    ],
+    "defendHits": [
+      6
+    ],
+    "defendDisrupt": [
+      5
+    ],
+    "comparison": "总伤害(对方命中+己方累计损失),伤害大者败;平局续轮"
+  },
+  "diceCount": {
+    "base": "单位SP",
+    "staffOfficer": "+1/参谋军官",
+    "nationality": "国籍加成(bs())",
+    "commander": "指挥官等级(R())",
+    "highGround": "+3 高台",
+    "river": "守方河流地形: rough+1 / pass+2 / 河无浮桥+3(仅第1轮)",
+    "cards": "战斗卡±修正",
+    "losses": "−本方累计消灭",
+    "special": "Thunder&Lightning 全体减半"
+  },
+  "rout": {
+    "threshold": 3,
+    "lancersWinner": 2,
+    "lancersLoser": 4
+  },
+  "siege": {
+    "breakRule": "攻方单回合消灭 ≥ 要塞等级(纸面值或 Hasty 2)且未被反击打光",
+    "fortressLevels": {
+      "Gibraltar": 5,
+      "others": 3
+    },
+    "looting": "Rape&Pillage: 1d6 + max(要塞-回合,0) ≥ 6 得 1 点",
+    "lootVp": {
+      "t_ge_12": 2,
+      "t_8_to_12": 1,
+      "t_lt_8_dice6": 1,
+      "else": 0
+    }
+  },
+  "movement": {
+    "cpCost": "r(): 平地+本方+免费移动→0,否则=部队SP;带将领军团=从属数+1",
+    "attrition": "o(): 山口/敌境移动/掉队各+SP 再掷骰扣损('5+公国'损耗是死分支,实际不触发)"
+  },
+  "units": {
+    "infantry": {
+      "sp": 1,
+      "die": 1
+    },
+    "cavalry": {
+      "sp": 2,
+      "die": 2
+    },
+    "artillery": {
+      "sp": 4,
+      "die": 4
+    },
+    "commanderRoll": "1d6: 1→-1骰, 2-4→等级无效, 5-6→阵亡(Bravest/Health/负伤修正)"
+  },
+  "disruption": {
+    "rule": "5 点扰乱可被 Discipline 类卡豁免(bs().l(侧)),可被卡牌逐层抵消/降级(elim→disrupt→无)"
+  },
+  "sideChar": {
+    "rule": "GameApp.d(char): 'a'↔'f' 互转(仅两阵营);'a'=同盟(英/西),'f'=法"
+  },
+  "battleEngineFields": {
+    "f": "winner(胜方!)",
+    "g": "loser(败方)",
+    "d": "attacker(攻方)",
+    "e": "defender(守方)",
+    "A": "攻击方承受伤害(防守方骰)",
+    "B": "防守方承受伤害(攻击方骰)"
+  }
+}

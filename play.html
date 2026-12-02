@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>威灵顿：半岛战争 1812-1814</title>
+<link rel="stylesheet" href="/fonts/fonts.css">
+<link rel="stylesheet" href="/common/client.css">
+<link rel="stylesheet" href="play.css?v=8">
+<script defer src="/common/client.js"></script>
+<script defer src="data.js"></script>
+<script defer src="play.js?v=14"></script>
+</head>
+<body class="wellington">
+
+<!-- 牌堆弹窗 -->
+<div id="deck_dialog" class="dialog" hidden>
+	<div class="dialog_header">牌堆分布（主牌堆 / 弃牌堆 / 已移除）</div>
+	<div class="dialog_x" onclick="hide_dialog('deck_dialog')">&#x274c;</div>
+	<div class="dialog_body"></div>
+</div>
+
+<!-- 规则弹窗 -->
+<div id="help_dialog" class="dialog" hidden>
+	<div class="dialog_header">游戏说明</div>
+	<div class="dialog_x" onclick="hide_dialog('help_dialog')">&#x274c;</div>
+	<div class="dialog_body">
+		<h4>威灵顿：半岛战争 1812-1814</h4>
+		<p>卡牌驱动兵棋。每回合 = 1 年。每张牌可作事件（E）或指挥点（C，数值 = Ops）。</p>
+		<p>冲动阶段：四家阵营（英/北法/南法/西）轮流出牌，任一阵营手牌打空则进入下一阶段。</p>
+		<p>战斗：每 1 SP 掷 1 个 d6（攻方 5/6 歼灭；守方 6 歼灭、5 扰乱）。</p>
+		<p>胜利：1814 年末终局 / 和平骰 / 征服西班牙。</p>
+	</div>
+</div>
+
+<!-- 卡牌操作弹出菜单（仿 PUG/HRC：点击手牌弹出） -->
+<menu id="card_popup" hidden>
+	<li class="title" id="card_popup_title">卡牌操作</li>
+	<li class="separator"></li>
+	<li data-action="play">🂠 打出（P）</li>
+	<li data-action="event">♟ 事件（E）</li>
+	<li data-action="cp">⚑ 指挥点（C）</li>
+	<li data-action="discard_for_reinforce">♻ 弃牌换增援</li>
+</menu>
+
+<!-- 卡牌放大预览（悬停手牌时显示） -->
+<div id="card_preview" hidden></div>
+
+<!-- 战斗/围城信息面板 -->
+<div id="battle_panel" hidden></div>
+
+<!-- 图表弹窗（战斗骰池/围攻/增援） -->
+<div id="charts_dialog" class="dialog" hidden>
+	<div class="dialog_header" id="charts_title">图表</div>
+	<div class="dialog_x" onclick="hide_dialog('charts_dialog')">&#x274c;</div>
+	<div class="dialog_body" id="charts_body"></div>
+</div>
+
+<header>
+	<div id="toolbar">
+		<span id="game-title">威灵顿：半岛战争 1812-1814</span>
+		<button class="table-btn" onclick="show_chart('battle')">战斗表</button>
+		<button class="table-btn" onclick="show_chart('siege')">围攻表</button>
+		<button class="table-btn" onclick="show_chart('reinforce')">增援表</button>
+		<button class="table-btn" onclick="show_deck_dialog()">牌堆</button>
+		<button class="table-btn" onclick="show_help_dialog()">规则</button>
+		<details>
+			<summary>☰</summary>
+			<menu></menu>
+		</details>
+	</div>
+	<!-- #actions 与 #prompt 由 /common/client.js 自动注入 -->
+</header>
+
+<aside>
+	<div id="roles"></div>
+	<div id="turn_info"></div>
+	<div id="log"></div>
+</aside>
+
+<main>
+	<div id="mapwrap">
+		<img id="mapimg" src="wellmap.jpg" alt="">
+		<svg id="map_svg" viewBox="0 0 1360 879"></svg>
+	</div>
+	<div class="panel-list">
+		<div class="panel">
+			<div class="panel-head">手牌 <span id="deck-info"></span></div>
+			<div class="panel-body" id="hand"></div>
+		</div>
+	</div>
+</main>
+
+<div id="space_tooltip" hidden></div>
+
+<footer id="status"></footer>
+
+</body>
+</html>

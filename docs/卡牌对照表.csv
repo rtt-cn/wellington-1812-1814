@@ -1,0 +1,111 @@
+﻿编号,英文名,中文名,Ops,标志,归属堆
+1,Form Square,方阵,2,响应,主牌堆
+2,The Cavalry Brigade,骑兵旅,2,响应,主牌堆
+3,Mud, Mud & More Mud,泥泞，泥泞，还是泥泞,6,响应,主牌堆
+4,Russian Front,俄国前线,0,事件 移除 洗牌,主牌堆(强打)
+5,Disaster on the Rhine,莱茵河上的灾难,0,事件 移除 洗牌,主牌堆(强打)
+6,Viceroys Overthrown,总督被推翻,0,事件 移除 洗牌,主牌堆(强打)
+7,Loot & Pillage,掠夺与洗劫,5,响应,主牌堆
+8,Bombardment,炮击,4,响应,主牌堆
+9,Passes Blocked,山口被封锁,2,响应,主牌堆
+10,Bridges Washed Away,桥梁被冲毁,2,响应,主牌堆
+11,Another Day of Battle,再战一日,6,响应,主牌堆
+12,Riding to the Rescue,驰援,3,战斗,主牌堆
+13,Atrocity,暴行,4,事件,主牌堆
+14,With Cold Iron,以冷铁相向,4,战斗,主牌堆
+15,The Forlorn Hope,敢死队,4,战斗,主牌堆
+16,La Sortie/Siege Relief,突围出击/解围,5,响应,主牌堆
+17,Portuguese Unrest,葡萄牙动乱,5,事件,主牌堆
+18,Royal Intervention,王室干预,8,事件,主牌堆
+19,Los Bandidos de Sierra,山地的强盗,3,事件,主牌堆
+20,La Patrie En Danger,祖国在危难中,2,事件 移除,主牌堆
+21,Really Big Guns,真正的重炮,5,战斗,主牌堆
+22,Ally Insulted,盟友受辱,4,响应,主牌堆
+23,Humbugged,被愚弄,5,响应,主牌堆
+24,The Hand of God,上帝之手,6,响应,主牌堆
+25,The General Staff,总参谋部,5,+ 事件,主牌堆
+26,Italian Adventure,意大利冒险,0,事件 洗牌,主牌堆(强打)
+27,Heavy Guns Stuck,重炮陷入泥泞,4,响应,主牌堆
+28,Artillery Duel,炮战,2,战斗,主牌堆
+29,Skirmishers Front!,散兵上前！,2,战斗,主牌堆
+30,Fortified Village,设防村庄,3,战斗,主牌堆
+31,Sauve qui peut!,各自逃命！,3,响应,主牌堆
+32,Before I was a Marshal I was a Grenadier,当元帅之前我是掷弹兵,4,响应,主牌堆
+33,Leader Disgraced,指挥官蒙羞,2,响应,主牌堆
+34,Sieze the Initiative,夺取先机,4,+,主牌堆
+35,Juramentados,宣誓者,2,响应,主牌堆
+36,The Scovell Ciphers,斯科维尔密码,4,响应,主牌堆
+37,Hasty Fortress,仓促堡垒,4,事件,主牌堆
+38,The Emperor Beckons,皇帝的召唤,0,事件 移除 洗牌,主牌堆
+39,Royalist Dissent,保王党的不满,3,事件 移除,主牌堆
+40,Call for Reinforcements,请求增援,5,战斗,主牌堆
+41,Stragglers,掉队者,3,响应,主牌堆
+42,Fog of War: Confusion Reigns at Headquarters,战争迷雾：混乱笼罩司令部,4,响应,主牌堆
+43,Dysentery,痢疾,4,响应,主牌堆
+44,Turning Movement,迂回机动,4,事件,主牌堆
+45,Column Harassed,纵队受扰,3,响应,主牌堆
+46,Corruption & Sabotage,腐败与破坏,0,事件 洗牌,主牌堆
+47,Call up the Next Class,征召下一批兵员,5,事件,主牌堆
+48,Rally!,重整！,6,响应,主牌堆
+49,Rear Guard,后卫,4,响应,主牌堆
+50,Extended Campaign,战局延长,5,事件 洗牌,主牌堆
+51,To the Death,战至最后一刻,6,响应,主牌堆
+52,Leader Wounded,指挥官负伤,4,响应,主牌堆
+53,Concentration of Forces,兵力集中,6,战斗,主牌堆
+54,Panic,恐慌,5,响应,主牌堆
+55,Outflanked!,被包抄！,4,响应,主牌堆
+56,Cavalry Raids,骑兵突袭,3,响应,主牌堆
+57,House of Rothschild,罗斯柴尔德家族,5,事件,主牌堆
+58,Sieze the High Ground,抢占高地,2,战斗,主牌堆
+59,Bravest of the Brave,勇者中的勇者,2,响应,主牌堆
+60,Turncoats,变节者,3,战斗,主牌堆
+61,Lancers,枪骑兵,3,响应,主牌堆
+62,Nationalist Uprising,民族主义起义,4,事件,主牌堆
+63,British Soldiers,英军士兵,6,事件,主牌堆
+64,Canada Invaded,加拿大被入侵,0,事件 移除 洗牌,主牌堆(强打)
+65,Palace Intrigue,宫廷阴谋,2,事件 洗牌,主牌堆
+66,Commander's Health,指挥官的健康,3,响应,主牌堆
+67,Conflicting Orders,相互冲突的命令,2,响应,主牌堆
+68,Train des Equipages,辎重队,2,响应,主牌堆
+69,Descent from the Sea,海上登陆,3,事件,主牌堆
+70,Massed Grenadiers,成群的掷弹兵,2,战斗,主牌堆
+71,Sappers & Pioneers,工兵与先锋,3,战斗,主牌堆
+72,The Other Wellesley,另一位韦尔斯利,3,事件 移除,主牌堆
+73,Conscripts,新兵,5,战斗,主牌堆
+74,Field Fortifications,野战工事,5,战斗,主牌堆
+75,Baggage Train Taken,辎重队被截获,3,响应,主牌堆
+76,Exploring Officers/Spies,侦察军官/间谍,6,+ 事件,主牌堆
+77,War Without End,无休止的战争,0,事件 移除 洗牌,主牌堆
+78,Reversal of Fortune,时来运转,6,响应,主牌堆
+79,Dilatory,拖延,3,响应,主牌堆
+80,Inefficient Intendant,无能的军需官,3,事件,主牌堆
+81,Thunder & Lightning,雷霆与闪电,3,战斗,主牌堆
+82,Scum of the Earth,人渣,2,响应,主牌堆
+83,A Change of Plans,计划变更,6,事件,主牌堆
+84,Beaten and Dispersed,被打散,5,响应,主牌堆
+85,All the Emperor's Horses,皇帝的所有马匹,6,事件,主牌堆
+86,The Eagles Come South,鹰旗南来,6,事件,主牌堆
+87,Militia,民兵,4,+ 战斗,家卡
+88,Partisans,游击队,6,+,家卡
+89,The Church,教会,5,+ 事件,家卡
+90,The Spanish Mob,西班牙暴民,5,+ 响应,家卡
+91,The Wild Geese,野鹅,3,+ 战斗,家卡
+92,Guerillas Strike,游击队员出击,5,+ 响应,家卡
+93,Admirality/Hearts of Oak,海军部/橡木之心,6,+ 事件,家卡
+94,Cavalry of St. George,圣乔治骑兵,6,+ 响应 事件,家卡
+95,The Rifle Brigade,来复枪旅,5,响应,家卡
+96,Bloody Bagpipes,血腥风笛,4,+ 战斗,家卡
+97,Damn Good Ground,绝佳地形,4,战斗,家卡
+98,The Light Division,轻装师,5,+ 事件,家卡
+99,Young Guard,青年近卫军,4,+ 响应,家卡
+100,Pontoon Trains,浮桥队,4,+ 响应,家卡
+101,German Conscripts,德国新兵,5,+ 事件,家卡
+102,Chasseurs & Hussars,猎骑兵与骠骑兵,4,+ 响应,家卡
+103,Naval Support,海军支援,6,+ 响应,家卡
+104,Imperial Favor,皇帝的恩宠,8,事件,家卡
+105,Afrancesados,亲法派,5,+ 事件,家卡
+106,Dragoons,龙骑兵,5,+ 事件,家卡
+107,Cuirassiers Charge,胸甲骑兵冲锋,3,响应,家卡
+108,March to the Guns,奔向炮声,4,响应,家卡
+109,'Duke of Damnation',“诅咒公爵”,6,+ 事件,家卡
+110,Twelve-Pounders,十二磅炮,3,战斗,家卡

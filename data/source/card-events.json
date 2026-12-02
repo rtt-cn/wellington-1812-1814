@@ -1,0 +1,1331 @@
+{
+  "generated": "2026-08-14T04:12:43.983Z",
+  "events": [
+    {
+      "number": 1,
+      "className": "BattleCardSpec",
+      "name": "Form Square",
+      "eventStrings": [
+        "Lancers",
+        "Lancers"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 2,
+      "className": "CardFormSquare",
+      "name": "The Cavalry Brigade",
+      "eventStrings": [
+        "after battle cards",
+        "after battle dice",
+        "Form Square",
+        "after battle cards",
+        "      The ",
+        " will receive 2 extra dice this battle round.",
+        " Cavalry Brigade bonus",
+        "Select the enemy battle card you would like to discard",
+        "      The ",
+        " is discarded from the battle.",
+        "rout announcement",
+        "Lancers",
+        "      The rout is negated by The Cavalry Brigade.",
+        "      The Cavalry Brigade is negated"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 3,
+      "className": "CardMud",
+      "name": "Mud, Mud & More Mud",
+      "eventStrings": [
+        "      A Mud marker is placed on "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 4,
+      "className": "CardDrawAnother",
+      "name": "Russian Front",
+      "eventStrings": [
+        "SP",
+        " draws another card.",
+        "The card drawn is "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 5,
+      "className": "CardDisasterOnTheRhine",
+      "name": "Disaster on the Rhine",
+      "eventStrings": [
+        "SP",
+        " draws another card.",
+        "The card drawn is "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 6,
+      "className": "CardViceroysOverthrown",
+      "name": "Viceroys Overthrown",
+      "eventStrings": [
+        "BR",
+        "SP",
+        " discards the following card:",
+        " draws another card.",
+        "The card drawn is "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 7,
+      "className": "CardLootPillage",
+      "name": "Loot & Pillage",
+      "eventStrings": [
+        "SP",
+        " also draws 1 card",
+        "** card drawn: ",
+        " **"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 8,
+      "className": "CardBombardment",
+      "name": "Bombardment",
+      "eventStrings": [
+        "after battle cards",
+        "      The ",
+        " will receive 3 extra dice ",
+        "this siege round.",
+        " Bombardment bonus"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 9,
+      "className": "CardPassesBlocked",
+      "name": "Passes Blocked",
+      "eventStrings": [
+        "Click on the mountain pass you would like to block",
+        "      The pass between ",
+        " and ",
+        " is blocked until ",
+        "         the start of ",
+        "'s next scheduled impulse"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 10,
+      "className": "CardBridgesWashedAway",
+      "name": "Bridges Washed Away",
+      "eventStrings": [
+        "Click on the river Line of March you would like to block",
+        "      The river between ",
+        " and ",
+        " is blocked until ",
+        "         the start of ",
+        "'s next scheduled impulse"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 11,
+      "className": "CardAnotherDayOfBattle",
+      "name": "Another Day of Battle",
+      "eventStrings": [
+        "Click on the next duchy from which you wish to intercept",
+        "Select the leader or leaderless soldier in ",
+        " that will intercept"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 12,
+      "className": "CardRidingToTheRescue",
+      "name": "Riding to the Rescue",
+      "eventStrings": [
+        "There are no ",
+        " leaders in the battle--no effect",
+        "Select the leader you will play Riding to the Rescue upon",
+        " is selected as the leader whose nationality will receive ",
+        "the extra SP",
+        "No way to take a single SP given the soldiers in the force pool  and the soldiers with ",
+        "No way to take a single SP given the soldiers in ",
+        " and the soldiers with ",
+        "Click on a duchy that will lose an SP, or click on the button to make change",
+        " added to ",
+        "'s force ",
+        "from the Force Pool",
+        "from ",
+        " SP",
+        " given back"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 13,
+      "className": "CardAtrocity",
+      "name": "Atrocity",
+      "eventStrings": [
+        "      Add 1 battle die in all battles with ",
+        " formations for the ",
+        "remainder of the turn",
+        "limbo"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 14,
+      "className": "CardWithColdIron",
+      "name": "With Cold Iron",
+      "eventStrings": [
+        "     (3 extra battle dice, but any 1's inflict a single friendly kill)"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 15,
+      "className": "CardPile3",
+      "name": "The Forlorn Hope",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 16,
+      "className": "CardInterceptBattle",
+      "name": "La Sortie/Siege Relief",
+      "eventStrings": [
+        "     Besieger loses 3 dice this siege round",
+        "     The ",
+        " will attempt to intercept and intiate a battle.",
+        "Click on the next duchy from which you wish to intercept",
+        "Select the leader or leaderless soldier in ",
+        " that will intercept"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 17,
+      "className": "CardPile",
+      "name": "Portuguese Unrest",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 18,
+      "className": "CardReserveCard",
+      "name": "Royal Intervention",
+      "eventStrings": [
+        "Select the home card you would like to take from the Reserve Pile",
+        "in hand",
+        " selects a Home Card of their choice from their Reserve Pile"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 19,
+      "className": "CardSixLoss",
+      "name": "Los Bandidos de Sierra",
+      "eventStrings": [
+        "Decompilation failed"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 20,
+      "className": "CardLaPatrieEnDanger",
+      "name": "La Patrie En Danger",
+      "eventStrings": [
+        "1 ",
+        " SP added to ",
+        "FN",
+        "FS"
+      ],
+      "availabilityStrings": [
+        "FN",
+        "FS"
+      ]
+    },
+    {
+      "number": 21,
+      "className": "CardReallyBigGuns",
+      "name": "Really Big Guns",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 22,
+      "className": "CardAllyInsulted",
+      "name": "Ally Insulted",
+      "eventStrings": [
+        "Select the power which will refuse to move as a subordinate to its ally",
+        " is the Power selected to be affected by Ally Insulted",
+        "  No Leader or Army of ",
+        " may move, intercept, or evade as part of",
+        "  an Army Group led by ",
+        "move announcement"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 23,
+      "className": "CardHumbugged",
+      "name": "Humbugged",
+      "eventStrings": [
+        "Select from moving force",
+        "Click on the duchy that contains the leader you would like to 'Humbug'",
+        "Click on the duchy that contains the leader you would like to 'Humbug'",
+        "Select the leader you would like to 'Humbug'",
+        " is 'Humbugged' -- his Battle Rating is Reduced to 1, and his Command",
+        "  Rating is reduced to 4 until the end of ",
+        "'s next ",
+        "scheduled Impulse.",
+        "Select the leader you would like to 'Humbug'",
+        " is 'Humbugged' -- his Battle Rating is Reduced to 1, and his Command",
+        "  Rating is reduced to 4 until the end of ",
+        "'s next ",
+        "scheduled Impulse.",
+        "No effect--there are no leaders on board."
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 24,
+      "className": "CardHandOfGod",
+      "name": "The Hand of God",
+      "eventStrings": [
+        "Select the Power from whose hand you will take a card",
+        " chooses ",
+        " to be the power from which it will take a card",
+        "The card randomly selected is ",
+        "The card randomly selected is ",
+        "The ",
+        " hand has no non-home cards--no effect!"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 25,
+      "className": "CardGeneralStaff",
+      "name": "The General Staff",
+      "eventStrings": [
+        "Select the Power to use The General Staff for a preemptive impulse",
+        " is selected to receive a resource and take a preemptive impulse",
+        "The impulse must start with two Ops that count as a plus(+) card"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 26,
+      "className": "CardItalianAdventure",
+      "name": "Italian Adventure",
+      "eventStrings": [
+        "BR",
+        "FS",
+        " draws a card from the deck",
+        "** card drawn: : ",
+        " **"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 27,
+      "className": "CardHeavyGunsStuck",
+      "name": "Heavy Guns Stuck",
+      "eventStrings": [
+        ": Would you like to continue with the siege? ",
+        " will cancel the siege."
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 28,
+      "className": "CardArtilleryDuel",
+      "name": "Artillery Duel",
+      "eventStrings": [
+        "  ** ",
+        " Die Roll: ",
+        " + ",
+        ") +2 (played event) = ",
+        " **",
+        "  ** ",
+        " Die Roll: ",
+        " + ",
+        ") = ",
+        " **",
+        " wins the artillery duel!",
+        " takes 2 disrupts before battle. These disrupted SPs do not add",
+        "battle dice and count as casualties (5 results) in the ensuing battle."
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 29,
+      "className": "CardSkirmishersFront",
+      "name": "Skirmishers Front!",
+      "eventStrings": [
+        "  ** ",
+        " Die Roll: ",
+        " +2(played event) = ",
+        " **",
+        "  ** ",
+        " Die Roll: ",
+        " **",
+        "SP",
+        "       The ",
+        " win the skirmish!"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 30,
+      "className": "CardFortifiedVillage",
+      "name": "Fortified Village",
+      "eventStrings": [
+        "      The ",
+        " will battle with 3 fewer dice",
+        "      The ",
+        " will be able to reduce two hits"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 31,
+      "className": "CardRally",
+      "name": "Sauve qui peut!",
+      "eventStrings": [
+        "no extras",
+        "Which side will incur attrition?",
+        "Are you sure you wish to have the friendly force incur attrition? "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 32,
+      "className": "CardMarshalGrenadier",
+      "name": "Before I was a Marshal I was a Grenadier",
+      "eventStrings": [
+        "Select the Leader whose battle rating will be used",
+        "'s Battle Rating will be used for ",
+        " special combat ",
+        "  ** 'Before I was a Marshal I was a Grenadier' ",
+        " roll: ",
+        ", ",
+        " **",
+        " killed, goes to the Regroup Box.",
+        " additional disrupt",
+        " additional elim"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 33,
+      "className": "CardLeaderDisgraced",
+      "name": "Leader Disgraced",
+      "eventStrings": [
+        "evasion",
+        " is disgraced!",
+        " is disgraced!",
+        "SP"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 34,
+      "className": "CardPlayConfirm",
+      "name": "Sieze the Initiative",
+      "eventStrings": [
+        "Select the Power to take a pre-emptive 3 CP Impulse",
+        "Are you sure you want ",
+        " to take a pre-emptive impulse?"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 35,
+      "className": "CardJuramentados",
+      "name": "Juramentados",
+      "eventStrings": [
+        "Click on the duchy to be affected by Juamentados",
+        " is targeted by Juramentados",
+        "SP",
+        "1 ",
+        " SP added to ",
+        "SP",
+        "SP"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 36,
+      "className": "CardScovellCiphers",
+      "name": "The Scovell Ciphers",
+      "eventStrings": [
+        "     The ",
+        " may attempt to intercept.",
+        "Click on the next duchy from which you wish to intercept",
+        "Select the leader or leaderless soldier in ",
+        " that will intercept",
+        "  There will be another round of battle in "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 37,
+      "className": "CardDuchyMarker",
+      "name": "Hasty Fortress",
+      "eventStrings": [
+        "No eligible duchies in which to construct a hasty fortress.  Card is discarded",
+        "Click on the duchy in which you would like to construct the Hasty Fortress",
+        "      A Hasty Fortress is constructed in "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 38,
+      "className": "CardEmperorBeckons",
+      "name": "The Emperor Beckons",
+      "eventStrings": [
+        "      France's Nationality Bonus is reduced to +1 for the rest of the game",
+        "  The Young Guard card is removed from the ",
+        " hand",
+        " draws another card.",
+        "** card drawn: ",
+        " **"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 39,
+      "className": "CardRoyalistDissent",
+      "name": "Royalist Dissent",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 40,
+      "className": "CardCallForReinforcements",
+      "name": "Call for Reinforcements",
+      "eventStrings": [
+        "     The ",
+        " may attempt to intercept.",
+        "Click on the next duchy from which you wish to intercept",
+        "Select the leader or leaderless soldier in ",
+        " that will intercept"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 41,
+      "className": "CardStragglers",
+      "name": "Stragglers",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 42,
+      "className": "CardFogOfWar",
+      "name": "Fog of War: Confusion Reigns at Headquarters",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 43,
+      "className": "CardDysentery",
+      "name": "Dysentery",
+      "eventStrings": [
+        "Click on the duchy you would like to suffer attrition",
+        " is selected to suffer attrition",
+        "Click on the duchy whose fort you would like to fall",
+        "Are you sure you wish to play this to help your enemy? ",
+        "** Dysentery die roll on the fort in ",
+        " (success on a 1 - ",
+        "):  ",
+        " **",
+        "      The fort in ",
+        " falls!",
+        "     The Hasty Fortress counter in ",
+        " is removed.",
+        "post siege flag",
+        "** Rape and Pillage Die Roll: ",
+        " + ",
+        " modifier = ",
+        " **",
+        "SP",
+        "SP",
+        "    No effect.",
+        "    No effect."
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 44,
+      "className": "CardTurningMovement",
+      "name": "Turning Movement",
+      "eventStrings": [
+        "     No effect; there are no ",
+        " Armies on the board",
+        "Click on the duchy that has the Army you would like to move",
+        "Select the leader you would like to perform the Turning Movement"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 45,
+      "className": "CardColumnHarassed",
+      "name": "Column Harassed",
+      "eventStrings": [
+        "move announcement",
+        "successful intercept",
+        "      interception cancelled by ",
+        "successful evasion",
+        "      evasion cancelled by "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 46,
+      "className": "CardCorruptionSabotage",
+      "name": "Corruption & Sabotage",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 47,
+      "className": "CardCallUpNextClass",
+      "name": "Call up the Next Class",
+      "eventStrings": [
+        "Click on the duchy to receive the 4 SPs",
+        "4 ",
+        " SPs added to "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 48,
+      "className": "CardRallyPanic",
+      "name": "Rally!",
+      "eventStrings": [
+        "no extras",
+        "Which side will you allow to ignore Disrupt 5 results?",
+        "Are you sure you wish to allow the enemy to ignore Disrupt 5 results? ",
+        "     All disrupts for ",
+        " cancelled"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 49,
+      "className": "CardRearGuard",
+      "name": "Rear Guard",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 50,
+      "className": "CardExtendedCampaign",
+      "name": "Extended Campaign",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 51,
+      "className": "CardToTheDeath",
+      "name": "To the Death",
+      "eventStrings": [
+        "after all overrun"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 52,
+      "className": "CardLeaderWounded",
+      "name": "Leader Wounded",
+      "eventStrings": [
+        "leader select",
+        "Click on the duchy that has the leader that will be wounded",
+        "Select the leader who will be wounded",
+        "Are you sure you wish to wound a friendly leader? "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 53,
+      "className": "CardConcentrationOfForces",
+      "name": "Concentration of Forces",
+      "eventStrings": [
+        "     The ",
+        " may attempt to intercept.",
+        "Click on the next duchy from which you wish to intercept",
+        "Select the leader or leaderless soldier in ",
+        " that will intercept"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 54,
+      "className": "CardPanic",
+      "name": "Panic",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 55,
+      "className": "CardOutflanked",
+      "name": "Outflanked!",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 56,
+      "className": "CardRaid",
+      "name": "Cavalry Raids",
+      "eventStrings": [
+        "Click on the duchy that has the army adjacent to the two duchies to be raided",
+        "Click on the two duchies you would like to raid",
+        " and ",
+        " will be affected by ",
+        "** ",
+        " dice roll for ",
+        ": ",
+        ", ",
+        " -- ",
+        " hit",
+        " **",
+        "Would you like to have the ",
+        " flag removed from ",
+        " to satisfy a loss?",
+        "  One loss satisfied by removing the flag in ",
+        "Chasseurs & Hussars",
+        "Chasseurs & Hussars",
+        "    Losses halved by Chasseurs & Hussars"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 57,
+      "className": "CardDraw2Cards",
+      "name": "House of Rothschild",
+      "eventStrings": [
+        ": Select the card which you will play, or one of the options below"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 58,
+      "className": "CardSeizeHighGround",
+      "name": "Sieze the High Ground",
+      "eventStrings": [
+        " Die Roll: ",
+        " +",
+        " +2(played card)",
+        " = ",
+        " Die Roll: ",
+        " +",
+        " = ",
+        "      The ",
+        " Sieze the High Ground!"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 59,
+      "className": "CardPile2",
+      "name": "Bravest of the Brave",
+      "eventStrings": [
+        "leader select printed battle <= 2",
+        "Click on the Duchy that has the leader to have his battle rating boosted",
+        "Select the leader who will be wounded",
+        "Are you sure you wish to play this to the benefit of an enemy leader? ",
+        " is selected to have his battle rating boosted by 1"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 60,
+      "className": "CardTurncoats",
+      "name": "Turncoats",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 61,
+      "className": "CardLancers",
+      "name": "Lancers",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 62,
+      "className": "CardNationalistUprising",
+      "name": "Nationalist Uprising",
+      "eventStrings": [
+        "Click on the duchy that will receive the two allied SPs",
+        "2 ",
+        " SPs added to ",
+        "      No eligible duchies: no effect."
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 63,
+      "className": "CardBritishSoldiers",
+      "name": "British Soldiers",
+      "eventStrings": [
+        "BR",
+        "SP",
+        "Click on the port duchy that will receive 4 ",
+        " SPs",
+        "4 ",
+        " SPs added to ",
+        "      No eligible port duchies for ",
+        " to place the British Soldiers.",
+        "BR",
+        "The British draw an additional card",
+        "BR",
+        "** card drawn: ",
+        " **",
+        "SP",
+        "The Spanish draw an additional card",
+        "SP",
+        "** card drawn: ",
+        " **"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 64,
+      "className": "CardDrawTracker",
+      "name": "Canada Invaded",
+      "eventStrings": [
+        "BR",
+        "FN",
+        " draws another card.",
+        "** card drawn: ",
+        " **"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 65,
+      "className": "CardPalaceIntrigue",
+      "name": "Palace Intrigue",
+      "eventStrings": [
+        "Select the power from whose hand you will draw a card",
+        " selects ",
+        " as the player who will trade a random card for ",
+        "Palace Intrigue",
+        " must play Palace Intrigue for 2 CPs during its next available impulse",
+        "The card randomly selected is ",
+        "The card randomly selected is "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 66,
+      "className": "CardCommandersHealth",
+      "name": "Commander's Health",
+      "eventStrings": [
+        "leader select",
+        "Click on the duchy that has the leader who will be affected by Commander's Health",
+        "Select the leader who will be affected by Commander's Health",
+        "Are you sure you wish to play Commander's Health on a friendly leader?",
+        " has his Battle Rating reduced to 0 for the rest of the Impulse"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 67,
+      "className": "CardConflictingOrders",
+      "name": "Conflicting Orders",
+      "eventStrings": [
+        "successful intercept",
+        "      interception cancelled by ",
+        "successful evasion",
+        "      evasion cancelled by ",
+        "      movement cancelled by "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 68,
+      "className": "CardTrainDesEquipages",
+      "name": "Train des Equipages",
+      "eventStrings": [
+        "after attrition dice"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 69,
+      "className": "CardDescentFromTheSea",
+      "name": "Descent from the Sea",
+      "eventStrings": [
+        "Click on the port duchy that will receive the British SP and Flag",
+        "BR",
+        "1 British SPs added to ",
+        "BR",
+        "      No eligible port duchies to place the British Formations."
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 70,
+      "className": "CardMassedGrenadiers",
+      "name": "Massed Grenadiers",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 71,
+      "className": "CardSappersPioneers",
+      "name": "Sappers & Pioneers",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 72,
+      "className": "CardOtherWellesley",
+      "name": "The Other Wellesley",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 73,
+      "className": "CardConscripts",
+      "name": "Conscripts",
+      "eventStrings": [
+        "Select the leader who will receive the SPs",
+        "2 ",
+        " SPs added to ",
+        "2 ",
+        " SPs added to the attacking force in "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 74,
+      "className": "CardFieldFortifications",
+      "name": "Field Fortifications",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 75,
+      "className": "CardBaggageTrainTaken",
+      "name": "Baggage Train Taken",
+      "eventStrings": [
+        "SP",
+        " also draws 1 card",
+        "** card drawn: ",
+        " **"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 76,
+      "className": "CardExploringOfficers",
+      "name": "Exploring Officers/Spies",
+      "eventStrings": [
+        "Decompilation failed"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 77,
+      "className": "CardWarWithoutEnd",
+      "name": "War Without End",
+      "eventStrings": [
+        " draws another card.",
+        "The card drawn is "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 78,
+      "className": "CardReversalOfFortune",
+      "name": "Reversal of Fortune",
+      "eventStrings": [
+        "BR",
+        "Click on the duchy to receive the 4 British SPs",
+        "4 British SPs added to "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 79,
+      "className": "CardOverrun",
+      "name": "Dilatory",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 80,
+      "className": "CardAttrition",
+      "name": "Inefficient Intendant",
+      "eventStrings": [
+        "There are currently no armies on the board--no effect",
+        "Click on the duchy that will suffer the attrition",
+        "Are you sure you wish to play the card on a friendly force? ",
+        "The army in ",
+        " is selected to check for attrition"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 81,
+      "className": "CardRetreat",
+      "name": "Thunder & Lightning",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 82,
+      "className": "CardAfterBattleWin",
+      "name": "Scum of the Earth",
+      "eventStrings": [
+        "There is no longer a battle winner; Scum of the Earth has no effect",
+        " and his army are Scum of the Earth"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 83,
+      "className": "CardDiscardDraw",
+      "name": "A Change of Plans",
+      "eventStrings": [
+        "Select the Power that will discard and draw",
+        " is selected to discard and draw",
+        "Non-Home card discarded: ",
+        "Home card discarded: ",
+        "card drawn: "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 84,
+      "className": "CardBeatenAndDispersed",
+      "name": "Beaten and Dispersed",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 85,
+      "className": "CardChasseursHussars",
+      "name": "All the Emperor's Horses",
+      "eventStrings": [
+        "Dragoons",
+        "removed",
+        "Chasseurs & Hussars",
+        "removed",
+        "Do not remove any cards",
+        "Select a card to be removed from the deck",
+        "Dragoons",
+        "limbo"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 86,
+      "className": "CardEaglesComeSouth",
+      "name": "The Eagles Come South",
+      "eventStrings": [
+        "in hand",
+        "discard",
+        "FN",
+        "Armée du Nord card drawn: ",
+        "FN",
+        "FS",
+        "Armée du Sud card drawn: ",
+        "FS",
+        "Click on the duchy to receive the 4 ",
+        " SPs",
+        "4 ",
+        " SPs added to "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 87,
+      "className": "CardMilitia",
+      "name": "Militia",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 88,
+      "className": "CardPartisans",
+      "name": "Partisans",
+      "eventStrings": [
+        "Click on the three duchies that will cause enemy attrition in all adjacent duchies"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 89,
+      "className": "CardTheChurch",
+      "name": "The Church",
+      "eventStrings": [
+        "Select one of the newly drawn cards if you would like to play it immediately"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 90,
+      "className": "CardSpanishMob",
+      "name": "The Spanish Mob",
+      "eventStrings": [
+        "SP",
+        "Click on the Duchy that will be attacked by The Spanish Mob",
+        "SP",
+        "2 ",
+        " SPs added to ",
+        "SP",
+        "SP",
+        "No eligible duchies--card is discarded."
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 91,
+      "className": "CardHomeCard2",
+      "name": "The Wild Geese",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 92,
+      "className": "CardGuerillasStrike",
+      "name": "Guerillas Strike",
+      "eventStrings": [
+        "SP",
+        "Click on the five duchies that will be re-flagged as Spanish",
+        "** Guerillas Strike Die Roll for ",
+        ": ",
+        "FN",
+        " +1(adjacent Allied formation) = ",
+        " -- ",
+        "no effect.",
+        "FN",
+        "FS",
+        "Click on the duchy that will undergo attrition"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 93,
+      "className": "CardAdmirality",
+      "name": "Admirality/Hearts of Oak",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 94,
+      "className": "CardFiveCpsSpain",
+      "name": "Cavalry of St. George",
+      "eventStrings": [
+        "SP"
+      ],
+      "availabilityStrings": [
+        "BR"
+      ]
+    },
+    {
+      "number": 95,
+      "className": "CardFrenchMoveBlock",
+      "name": "The Rifle Brigade",
+      "eventStrings": [
+        "after battle cards"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 96,
+      "className": "CardBloodyBagpipes",
+      "name": "Bloody Bagpipes",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 97,
+      "className": "CardHomeCard3",
+      "name": "Damn Good Ground",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 98,
+      "className": "CardBritish",
+      "name": "The Light Division",
+      "eventStrings": [
+        "BR",
+        "Select the leader who will benefit from The Light Division this turn",
+        " receives the Light Division."
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 99,
+      "className": "CardNegateFour",
+      "name": "Young Guard",
+      "eventStrings": [
+        "French Young Guard bonus",
+        " disrupt ",
+        " negated for the 4",
+        " rolled"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 100,
+      "className": "CardRiverNegated",
+      "name": "Pontoon Trains",
+      "eventStrings": [
+        "Click on the river Line of March you would like to negate",
+        "      The river between ",
+        " and ",
+        " is negated for ",
+        " until",
+        "         the start of ",
+        "'s next scheduled impulse"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 101,
+      "className": "CardGermanConscripts",
+      "name": "German Conscripts",
+      "eventStrings": [
+        "Click on the duchy to receive the 4 ",
+        " SPs",
+        "4 ",
+        " SPs added to "
+      ],
+      "availabilityStrings": [
+        "Russian Front"
+      ]
+    },
+    {
+      "number": 102,
+      "className": "CardFrenchSharing",
+      "name": "Chasseurs & Hussars",
+      "eventStrings": [],
+      "availabilityStrings": []
+    },
+    {
+      "number": 103,
+      "className": "CardNavalSupport",
+      "name": "Naval Support",
+      "eventStrings": [
+        "BR",
+        "Click on the duchy where French attrition will be negated",
+        "     Naval Support negates all French attrition in ",
+        " this impulse.",
+        "     Naval Support blocks the British naval move!"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 104,
+      "className": "CardImperialFavor",
+      "name": "Imperial Favor",
+      "eventStrings": [
+        " plays Imperial Favor to draw two cards",
+        "Select one of the newly drawn cards if you would like to play it immediately",
+        "in hand",
+        "removed",
+        "Select the card you would like to add to your hand",
+        " plays Imperial Favor to select a Home Card and gain a Resource.",
+        "    Card drawn: "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 105,
+      "className": "CardMadrid",
+      "name": "Afrancesados",
+      "eventStrings": [
+        "Madrid",
+        "Madrid",
+        " now control Madrid: Afreancesados no longer playable",
+        "SP",
+        "Click on the Duchy that will receive the 2 SPs",
+        "2 ",
+        " SPs added to ",
+        "No legal place to put the SPs--",
+        " has no effect"
+      ],
+      "availabilityStrings": [
+        "Madrid"
+      ]
+    },
+    {
+      "number": 106,
+      "className": "CardDragoons",
+      "name": "Dragoons",
+      "eventStrings": [
+        "leader select",
+        "Click on the duchy that has the leader that will get the Dragoons",
+        "Select the leader to receive the Dragoons",
+        "Are you sure you wish to play Dragoons to the benefit of an enemy leader? ",
+        "The dragoon counter is placed upon ",
+        "limbo"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 107,
+      "className": "CardCuirassiersCharge",
+      "name": "Cuirassiers Charge",
+      "eventStrings": [
+        "after battle dice"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 108,
+      "className": "CardInterception",
+      "name": "March to the Guns",
+      "eventStrings": [
+        "     The ",
+        " may attempt to intercept.",
+        "Click on the next duchy from which you wish to intercept",
+        "Select the leader or leaderless soldier in ",
+        " that will intercept"
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 109,
+      "className": "DukeMove",
+      "name": "'Duke of Damnation'",
+      "eventStrings": [
+        "FS",
+        "Duke1",
+        "Click on the first duchy to which you will move ",
+        "FS",
+        " move",
+        " to ",
+        "Duke2",
+        "End move in ",
+        "Click on the next duchy to which you will move ",
+        "FS",
+        " move",
+        " to ",
+        "FS",
+        "Are you sure you are done moving Soult? ",
+        "Soult ends his move in "
+      ],
+      "availabilityStrings": []
+    },
+    {
+      "number": 110,
+      "className": "CardTwelvePounders",
+      "name": "Twelve-Pounders",
+      "eventStrings": [],
+      "availabilityStrings": []
+    }
+  ]
+}
